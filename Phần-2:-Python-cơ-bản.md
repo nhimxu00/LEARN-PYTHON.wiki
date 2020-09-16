@@ -51,14 +51,14 @@ Từ menu Bắt đầu Windows, IDLE tốt và mở Ứng dụng:
 - Các phép tính +, -, *, / tương tự như cấp số cộng mà chúng ta đã biết.
 Thí dụ:
     ``
-    >>> in (1 + 2)
-    3
-    >>> in (3 - 2)
-    1
-    >>> in (3 * 4)
-    12
-    >>> in (1/2)
-    0,5
+   >>> print(1 + 2)
+   3
+   >>> print(3 - 2)
+   1
+   >>> print(3 * 4)
+   12
+   >>> print(1/2)
+   0.5
     ``
 - Phép chia số nguyên (//) và số dư (%) được thực hiện để chia các số nguyên.
     Thí dụ:
@@ -74,7 +74,7 @@ Thí dụ:
     Ví dụ: 2 ^
     ``
     >>> 2 ** 3
-    số 8
+     8
     >>> 3 ** 2
     9
     ``
@@ -106,7 +106,7 @@ hoặc trích dẫn duy nhất:
 a = '' 'Lorem ipsum dolor sit amet, consectetur adipiscing elit,
 sed do eiusmod tempor incididunt
 ut labre et dolore magna aliqua. ''
-in (a)
+print(a)
 ``
 ###  Chấp nhận đầu vào từ người dùng bằng Python
 - Giá trị của các biến có thể được khai báo trực tiếp trong chương trình, tuy nhiên, trong nhiều trường hợp chúng ta muốn sử dụng lại chương trình đã viết với các bộ dữ liệu đầu vào khác, trong trường hợp này chúng ta cần cho phép người dùng nhập dữ liệu cho các biến từ bàn phím.
@@ -134,10 +134,10 @@ Trong Python, điều này được thực hiện thông qua lệnh đầu vào:
     - Chuỗi + Số nguyên bị lỗi
     ``
     >>> 'khoa' + 5
-    Traceback (cuộc gọi gần đây nhất cuối cùng):
-    Tệp "<pyshell # 0>", dòng 1, trong <module>
-        'khoa' + 5
-    TypeError: chỉ có thể nối str (không phải "int") với str
+    Traceback (most recent call last):
+     File "<pyshell#0>", line 1, in <module>
+    'khoa' + 5
+     TypeError: can only concatenate str (not "int") to str
     ``
 - Chuỗi nhân và Int
     - string * int
@@ -148,10 +148,11 @@ Trong Python, điều này được thực hiện thông qua lệnh đầu vào:
     - string * string (Lỗi)
     ``
     >>> 'Khoa' * 'Khoa'
-    Traceback (cuộc gọi gần đây nhất cuối cùng):
-    Tệp "<pyshell # 0>", dòng 1, trong <module>
-    'Khoa' * 'Khoa'
-    TypeError: không thể nhân chuỗi với không phải int của kiểu 'str'
+   >>> 'Khoa' * 'Khoa'
+   Traceback (most recent call last):
+   File "<pyshell#0>", line 1, in <module>
+   'Khoa' *'Khoa'
+    TypeError: can't multiply sequence by non-int of type 'str'
     ``
 ###  Biến trong Python
 - Các biến được sử dụng để lưu trữ các giá trị trong quá trình tính toán chương trình
@@ -183,11 +184,11 @@ Ví dụ:
     >>> print (a)
     3
     >>> del a
-    in (a)
-    Traceback (cuộc gọi gần đây nhất cuối cùng):
-    Tệp "<pyshell # 12>", dòng 1, trong <module>
-        in (a)
-    NameError: tên 'a' không được xác định
+    print(a)
+    Traceback (most recent call last):
+    File "<pyshell#12>", line 1, in <module>
+        print(a)
+    NameError: name 'a' is not defined
     ``
 - Mỗi biến sau khi được khai báo sẽ chứa một giá trị nhất định, gọi là dữ liệu. Giá trị dữ liệu này sẽ phụ thuộc vào một trong các kiểu dữ liệu mà Python hỗ trợ
     - Kiểu dữ liệu số
