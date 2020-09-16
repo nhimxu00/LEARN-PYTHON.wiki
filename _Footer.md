@@ -68,7 +68,7 @@ Mã sạch Python: https://github.com/zedr/clean-code-python
 - [ Phần 4 ] (section-04-functions-and-modules-in-python / README.md)
 - [ Phần 5 ] (phần-05-xử lý ngoại lệ - & - tệp-xử lý-trong-python / README.md)
 - [ Phần 6 ] (section-06-some-more-type-in-python / README.md)
-##  Ngày 3 (18/7/2020)
+##  Ngày 3 
 ###  Tiến trình hôm nay
 - Học lập trình chức năng trong Python (Phần 7)
     - Lập trình hàm trong python
