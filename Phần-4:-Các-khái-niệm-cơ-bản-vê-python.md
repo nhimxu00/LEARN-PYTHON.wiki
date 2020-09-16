@@ -146,55 +146,55 @@
 ### Passing functions as arguments in Python
 - Một hàm có thể nhận nhiều đối số, các đối số này có thể là đối tượng, biến (cùng kiểu dữ liệu hoặc khác nhau) và hàm. Các hàm Python là các đối tượng lớp đầu tiên. Trong ví dụ dưới đây, một hàm được gán cho một biến. Phép gán này không gọi hàm. Nó lấy đối tượng chức năng được tham chiếu bằng la hét và tạo ra một tên thứ hai trỏ đến nó, la hét.
     ``
-    def shout(text):  
-        return text.upper()  
-    print(shout('Hello'))  
-    yell = shout  
-    print(yell('Hello'))  
-    ```
-    Output:
-    ```
-    HELLO
-    HELLO
-    ```
-### Modules in Python
-- When building a large program, usually the functions will be broken down into modules for easy development and maintenance.
-    Example : 
-    ```
-    #main.py
-    def add2num(a,b):
-        return a + b
-    print(add2num(1,2))
-    ```
-    - When the program is large, instead of putting all the functions in one file, we create small files to contain processing functions, such as the add.py file with the following content:
-    ```
-    def add2num(a,b):
-        return a + b
-    ```
+    def hét (văn bản):  
+        trả về text.upper ()  
+    print (hét lên ('Xin chào'))  
+    yell = hét lên  
+    print (la lên ('Xin chào'))  
+    ``
+    Đầu ra:
+    ``
+    XIN CHÀO
+    XIN CHÀO
+    ``
+###  Mô-đun trong Python
+- Khi xây dựng một chương trình lớn, thông thường các chức năng sẽ được chia nhỏ thành các module để dễ dàng phát triển và bảo trì.
+    Thí dụ : 
+    ``
+    # main.py
+    def add2num (a, b):
+        trả về a + b
+    print (add2num (1,2))
+    ``
+    - Khi chương trình lớn, thay vì đặt tất cả các chức năng trong một tệp, chúng ta tạo tệp nhỏ để chứa các hàm xử lý, chẳng hạn như tệp add.py có nội dung sau:
+    ``
+    def add2num (a, b):
+        trả về a + b
+    ``
     -
-### Quiz For Section 4
-- Code reuse helps in:
-    - Reducing the repetition of code
-    - Optimizing the code
-    - Making the code more readable
-- Code reuse can be achieved by using: Functions
-- A function in Python can:
-    - Return values
+###  Câu đố cho Phần 4
+- Tái sử dụng mã giúp:
+    - Giảm sự lặp lại của mã
+    - Tối ưu hóa mã
+    - Làm cho mã dễ đọc hơn
+- Có thể sử dụng lại mã bằng cách sử dụng:
+- Một hàm trong Python có thể:
+    - Trả lại giá trị
     - Accept values
-### Coding challenge 4
-- Create a BMI calculator, BMI which stands for Body Mass Index can be calculated using the formula:
-    BMI = (weight in Kg)/(Height in Meters)^2.
-- Write python code which can accept the weight and height of a person and calculate his BMI.
-    note: Make sure to use a function which accepts the height and weight values and returns the BMI value.
-### Coding challenge 4 solution
-    ```
-    def calculate_BMI(new_weight, new_height):
-        new_bmi = new_weight/(pow(new_height, 2))
-        return new_bmi
-    weight = float(input('Enter weight in Kgs'))
-    height = float(input('Enter height in meters'))
-    bmi = calculate_BMI(weight, height)
-    print(bmi)
-    ```
+###  Thử thách mã hóa 4
+- Tạo một máy tính BMI, BMI là viết tắt của Chỉ số khối cơ thể có thể được tính bằng công thức:
+    BMI = (cân nặng tính bằng Kg) / (chiều cao tính bằng mét) ^ 2.
+- Viết mã python có thể chấp nhận cân nặng và chiều cao của một người và tính chỉ số BMI của người đó.
+    lưu ý: Đảm bảo sử dụng một hàm chấp nhận giá trị chiều cao và cân nặng và trả về giá trị BMI.
+###  Giải pháp thử thách mã hóa 4
+    ``
+    def tính_BMI (new_weight, new_height):
+        new_bmi = new_weight / (pow (new_height, 2))
+        trả lại new_bmi
+    weight = float (input ('Nhập trọng lượng theo Kgs'))
+    height = float (input ('Nhập chiều cao tính bằng mét'))
+    bmi = tính_BMI (cân nặng, chiều cao)
+    in (bmi)
+    ``
 
-### Notes & Summary For Section 4
+###  Ghi chú & Tóm tắt cho Phần 4
