@@ -13,22 +13,22 @@
 ###  Câu lệnh if và Elif trong Python
 - Nếu cấu trúc trong Python:
     ``
-    nếu <điều kiện>:
-        <Lệnh>
-    ---
-    nếu <điều kiện>:
-        <Lệnh 1>
-    khác:
-        <Lệnh 2>
-    ---
-    nếu <điều kiện 1>:
-        <Lệnh 1>
-    elif <điều kiện 2>:
-        <Lệnh 2>
-    elif <điều kiện 3>:
-        <Lệnh 3>
-    khác:
-        <Lệnh 4>
+   if <condition>:
+    <Command>
+   ---
+   if <condition>:
+     <Command 1>
+   else:
+    <Command 2>
+  ---
+  if <condition 1>:
+     <Command 1>
+  elif <condition 2>:
+     <Command 2>
+  elif <condition 3>:
+      <Command 3>
+  else:
+    <Command 4>
     ```
 - Lưu ý:
     - Cuối dòng câu lệnh if / elif / else là dấu hai chấm. Python sử dụng dấu hai chấm để bắt đầu một khối lệnh con
@@ -53,10 +53,10 @@
     a = float (a)
     b = input ('Số thứ hai:')
     b = float (b)
-    nếu a <b:
-    in (a)
-    khác:
-    in (b)
+   if a < b:
+       print(a)
+    else:
+       print(b)
     ``
 ###  Giới thiệu về danh sách bằng Python
 - Kiểu dữ liệu List được sử dụng để chứa một loạt các phần tử. Khi khai báo giá trị, các phần từ của Danh sách được bao gồm trong [].
@@ -110,7 +110,7 @@ Phần tử đầu tiên trong thứ tự là [0]
     ```
     >>> ds = [1, 2, 3, 4, 5]
     >>> ds.append (6)
-    >>> in (ds)
+    >>> print (ds)
     [1, 2, 3, 4, 5, 6]
     ``
 - Chức năng loại bỏ: Loại bỏ một phần tử khỏi Danh sách
@@ -118,7 +118,7 @@ Phần tử đầu tiên trong thứ tự là [0]
     ``
     >>> ds = [1, 2, 3, 4, 5]
     >>> ds.remove (3)
-    >>> in (ds)
+    >>> print (ds)
     [1, 2, 4, 5]
     ``
 - Chức năng mở rộng: Nối Danh sách con ở cuối Danh sách
@@ -126,7 +126,7 @@ Phần tử đầu tiên trong thứ tự là [0]
     ``
     >>> ds = [1, 2, 3, 4, 5]
     >>> ds.extend ([6, 7])
-    >>> in (ds)
+    >>> print (ds)
     [1, 2, 3, 4, 5, 6, 7]
     ``
 - Bổ sung 2 Danh sách: Trả về một Danh sách mới bằng cách ghép 2 Danh sách lại với nhau
@@ -134,7 +134,7 @@ Phần tử đầu tiên trong thứ tự là [0]
     ``
     >>> ds = [1, 2, 3, 4, 5]
     >>> ds + = [6, 7]
-    >>> in (ds)
+    >>> print (ds)
     [1, 2, 3, 4, 5, 6, 7]
     ``
 - Reverse function: reverse a List
@@ -142,21 +142,21 @@ Phần tử đầu tiên trong thứ tự là [0]
     ``
     >>> ds = [1, 2, 3, 4, 5]
     >>> ds.reverse ()
-    >>> in (ds)
+    >>> print (ds)
     [5, 4, 3, 2, 1]
     ```
 - Thao tác in: Kiểm tra xem một phần tử có trong Danh sách hay không
     Ví dụ:
     ``
     >>> ds = [1, 2, 3, 4, 5]
-    >>> in (1 trong ds)
+    >>> print (1 trong ds)
     Thật
     ```
 - Không hoạt động: Kiểm tra xem một phần tử không có trong Danh sách
     Ví dụ:
     ``
     >>> ds = [1, 2, 3, 4, 5]
-    >>> in (3 không trong ds)
+    >>> print (3 không trong ds)
     Sai
     ``
 
@@ -195,8 +195,8 @@ Phần tử đầu tiên trong thứ tự là [0]
 - Ví dụ:
     - Create a sequence of numbers from 3 to 5, and print each item in the sequence:
     ``
-    x = dải (3, 6)
-    cho n trong x:
+    x = range (3, 6)
+    for n in x:
     print (n)
     3
     4
@@ -204,8 +204,8 @@ Phần tử đầu tiên trong thứ tự là [0]
     ``
     - Tạo một dãy số từ 3 đến 19, nhưng tăng dần lên 2 thay vì 1:
     ``
-    x = dải (3, 10, 2)
-    cho n trong x:
+    x = range(3, 10, 2)
+    for n in x:
     print(n)
     3
     5
@@ -217,24 +217,24 @@ Phần tử đầu tiên trong thứ tự là [0]
     ``
     def function_name (<list_variables_name>):
         <chức năng lệnh>
-        trả lại <result>
+        return <result>
     ``
     Ví dụ:
     ``
     def square (x):
-    trả về x * x
-    cho tôi trong phạm vi (1.11):
-    print (f '{i} * {i} = {square (i)}')
+          return  x * x
+   for i in range (1.11):
+        print (f '{i} * {i} = {square (i)}')
     ``
 - Hàm trả về nhiều giá trị
     - Một hàm có thể trả về nhiều giá trị, danh sách các giá trị trả về được phân tách bằng dấu phẩy
     Ví dụ:
     ``
-    def calcAreaAndPerimeter (chiều rộng, chiều cao):
-        S = chiều rộng * chiều cao
-        P = 2 * (chiều rộng + chiều cao)
-        trả về S, P
-    A, P = calcAreaAndPerimeter (5, 4)
+    def calcAreaAndPerimeter (width, height):
+         S = width * height
+         P = 2 * (width + height)
+         return S, P
+     A , P = calcAreaAndPerimeter (5, 4)
     print ('A =', A)
     print ('P =', P)
     ``
@@ -243,34 +243,34 @@ Phần tử đầu tiên trong thứ tự là [0]
     - Khi khai báo hàm có thể khai báo giá trị mặc định cho các tham số. Khi gọi hàm, nếu thiếu một tham số nhưng giá trị mặc định đã được khai báo trong phần khai báo hàm thì tham số đó sẽ được chuyển thành giá trị mặc định.
     ``
     def getAddress (street, city, country = 'Viet Nam'):
-    return f '{street}, {city}, {country}' 
+          return f '{street}, {city}, {country}' 
     print (getAddress ('Thái Hà', 'Hà Nội'))
     ``
 ###  For Loop bằng Python
 - Cấu trúc vòng lặp for dùng để thực hiện một vòng lặp với số lần lặp đã biết trước. Cấu trúc vòng lặp for như sau:
     ``
-    cho tên_biến trong list_variable:
-        <block_code>
+    for variables_name in list_variable:
+         <block_code>
     ``
 - Cách biểu diễn các giá trị lặp đặt trong vòng lặp for
     - Liệt kê các thành phần của một tập giá trị. Ví dụ [1, 2, 3, 4, 5]. Đây thực chất là dữ liệu kiểu Danh sách (mô tả sau).
     - Cấu trúc sử dụng:
     ``
-    phạm vi (<end>)
+    range(<end>)
     ``
     - Biểu thức này đại diện cho một tập hợp các số nguyên từ 0 đến giá trị: end, (tức là end-1).
     Ví dụ:
     ``
-    phạm vi (5) → 0, 1, 2, 3, 4
+    range (5) → 0, 1, 2, 3, 4
     ``
     - Cấu trúc sử dụng:
     ``
-    phạm vi (bắt đầu, kết thúc)
+    range(bắt đầu, kết thúc)
     ``
     - Biểu thức này đại diện cho tập hợp các số nguyên từ <start> đến <end-1>
     Ví dụ:
     ``
-    phạm vi (1, 5) → 1, 2, 3, 4
+    range(1, 5) → 1, 2, 3, 4
     ``
     - Cấu trúc sử dụng:
     ``
@@ -286,14 +286,14 @@ Phần tử đầu tiên trong thứ tự là [0]
     - Ví dụ 1: Tính tổng các số từ 1 đến 100
     ``
     S = 0
-    cho tôi trong phạm vi (1, 101):
-        S + = i
+    for i in range (1, 101):
+         S + = i
     print ('S =', S)
     ``
     - Ví dụ 2: Viết chương trình in bảng cửu chương
     ``
-    cho tôi trong phạm vi (2, 10):
-        cho j trong phạm vi (2, 10):
+    for i in range (2, 10):
+        for j in range (2, 10):
             print (i, '*', j, '=', i * j)
     ``
 ###  Logic Boolean trong Python
@@ -305,22 +305,22 @@ Phần tử đầu tiên trong thứ tự là [0]
 - Khi bạn so sánh hai giá trị, biểu thức được đánh giá và Python trả về câu trả lời Boolean:
     Thí dụ:
     ``
-    >>> in (10> 9)
-    Thật
-    >>> in (10 == 9)
-    Sai
-    >>> in (10 <9)
-    Sai
+    >>> print(10 > 9)
+    True
+    >>> print(10 == 9)
+    False
+    >>> print(10 < 9)
+    False
     ``
 - Khi bạn chạy một điều kiện trong câu lệnh if, Python trả về True hoặc False:
     Thí dụ:
     ``
     a = 1
     b = 2
-    nếu a> b:
-        print ('a> b')
-    khác:
-        print ('a <b')
+    if a > b:
+        print('a > b')
+    else:
+        print('a < b')
     ``
 ###  Vòng lặp While trong Python
 - Cấu trúc vòng lặp while dùng để thực hiện vòng lặp với số lần lặp chưa biết trước. Cấu trúc vòng lặp while như sau:
@@ -330,27 +330,26 @@ Phần tử đầu tiên trong thứ tự là [0]
     ``
 - Một số ví dụ minh họa
     - Ví dụ 1: Kiểm tra một số có phải là số nguyên tố hay không
-    ``
-    x = int (input ('x ='))
-    i = 2
-    trong khi tôi * i <= x:
-        nếu x% i == 0:
-            j = x // tôi
-            print (x, '=', i, '*', j)
-            lối ra ()
-        i + = 1
-    print (x, 'là số nguyên tố')
+   x = int (input ('x ='))
+   i = 2
+   while i * i <= x:
+        if x% i == 0:
+             j = x // i
+             print (x, '=', i, '*', j)
+             exit ()
+         i + = 1
+   print (x, 'is prime')
     ``
 
     - Ví dụ 2: Chuyển một số từ thập phân sang nhị phân
     ``
-    x = int (input ('x ='))
-    s = ''
-    trong khi x> 0:
-        i = x% 2
-        s = str (i) + s
-        x = int (x / 2)
-    in (các)
+   x = int (input ('x ='))
+   s = ''
+   while x> 0:
+       i = x% 2
+       s = str (i) + s
+       x = int (x / 2)
+   print (s)
     ``
 ###  Câu đố cho Phần 3
 - Giá trị nào sau đây là hai giá trị boolean có thể có: Đúng và Sai
@@ -378,14 +377,14 @@ in (thực phẩm)
 ###  Giải pháp thách thức mã hóa 3
 - Nhiệm vụ 1:
     ``
-    cho x trong phạm vi (5):
-        print ('Tôi là một lập trình viên') 
+   for x in range(5):
+        print('I am a programmer') 
     ``
 - Nhiệm vụ 2:
     ``
-    def display_square ():
-        cho x trong phạm vi (1,10):
-            in (x * x)
-    display_square ()
+  def display_square():
+      for x in range(1,10):
+        print(x*x)
+  display_square()
     ``
 ###  Ghi chú & Tóm tắt cho Phần 3
