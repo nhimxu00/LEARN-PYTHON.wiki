@@ -36,7 +36,7 @@
 - Để xử lý từng ngoại lệ ngoại lệ riêng lẻ, loại ngoại lệ có thể được chỉ định trong khai báo ngoại trừ
     ``
     try:
-        # do something
+         do something
     except ErrorType1:
         print("Error type 1")
     except ErrorType2:
