@@ -312,80 +312,80 @@ Phần tử đầu tiên trong thứ tự là [0]
     >>> in (10 <9)
     Sai
     ``
-- When you run a condition in an if statement, Python returns True or False:
-    Example:
-    ```
+- Khi bạn chạy một điều kiện trong câu lệnh if, Python trả về True hoặc False:
+    Thí dụ:
+    ``
     a = 1
     b = 2
-    if a > b:
-        print('a > b')
-    else:
-        print('a < b')
-    ```
-### While loop in Python
-- The while loop structure is used to execute a loop with an unknown number of iterations. The while loop structure is as follows:
-    ```
-    while(<condition>):
-        <command line>
-    ```
-- Some illustrative examples
-    - Example 1: Checks whether a number is prime
-    ```
+    nếu a> b:
+        print ('a> b')
+    khác:
+        print ('a <b')
+    ``
+###  Vòng lặp While trong Python
+- Cấu trúc vòng lặp while dùng để thực hiện vòng lặp với số lần lặp chưa biết trước. Cấu trúc vòng lặp while như sau:
+    ``
+    while (<điều kiện>):
+        <dòng lệnh>
+    ``
+- Một số ví dụ minh họa
+    - Ví dụ 1: Kiểm tra một số có phải là số nguyên tố hay không
+    ``
     x = int (input ('x ='))
     i = 2
-    while i * i <= x:
-        if x% i == 0:
-            j = x // i
+    trong khi tôi * i <= x:
+        nếu x% i == 0:
+            j = x // tôi
             print (x, '=', i, '*', j)
-            exit ()
+            lối ra ()
         i + = 1
-    print (x, 'is prime')
-    ```
+    print (x, 'là số nguyên tố')
+    ``
 
-    - Example 2: Converts a number from decimal to binary
-    ```
+    - Ví dụ 2: Chuyển một số từ thập phân sang nhị phân
+    ``
     x = int (input ('x ='))
     s = ''
-    while x> 0:
+    trong khi x> 0:
         i = x% 2
         s = str (i) + s
         x = int (x / 2)
-    print (s)
-    ```
-### Quiz For Section 3
-- Which of the following are the two possible boolean values: True and False
-- != is a: Comparison operator
-- The difference between = & == : == is a comparison operatorr and = is an assignment operator
-- A list is represented in: [ ] square brackets
-- A while and a for loop is used for: Repeating a set of code multiple number of times
-### Coding challenge 2
-- Create a list of your favorite food items, the list should have minimum 5 elements.
-- List out the 3rd element in the list.
-- Add additional item to the current list and display the list.
-- Insert an element named tacos at the 3rd index position of the list and print out the list elements.
-### Coding challenge 2 solution
-```
-food = ['eggs', 'pizza', 'cupcake', 'burger', 'salmon']
-print(food[2])
-food.append('cake')
-print(food)
-food.insert(3, 'tacos')
-print(food)
-```
-### Coding challenge 3
-- Task no 1: Using a for-loop and a range function, print "I am a programmer" 5 times.
-- Task no 2: Create a function which displays out the square values of numbers from 1 to 9.
-### Coding challenge 3 solution
-- Task 1:
-    ```
-    for x in range(5):
-        print('I am a programmer') 
-    ```
-- Task 2:
-    ```
-    def display_square():
-        for x in range(1,10):
-            print(x*x)
-    display_square()
-    ```
-### Notes & Summary For Section 3
+    in (các)
+    ``
+###  Câu đố cho Phần 3
+- Giá trị nào sau đây là hai giá trị boolean có thể có: Đúng và Sai
+- ! = là một: Toán tử so sánh
+- Sự khác biệt giữa = & ==: == là một toán tử so sánh và = là một toán tử gán
+- Một danh sách được biểu diễn trong: [] dấu ngoặc vuông
+- Vòng lặp while và for được sử dụng để: Lặp lại một bộ mã nhiều lần
+###  Thử thách mã hóa 2
+- Tạo danh sách các món ăn yêu thích của bạn, danh sách phải có tối thiểu 5 yếu tố.
+- Liệt kê ra phần tử thứ 3 trong danh sách.
+- Thêm mục bổ sung vào danh sách hiện tại và hiển thị danh sách.
+- Chèn một phần tử có tên là tacos vào vị trí chỉ mục thứ 3 của danh sách và in ra các phần tử trong danh sách.
+###  Giải pháp thử thách mã hóa 2
+``
+food = ['egg', 'pizza', 'cupcake', 'burger', 'cá hồi']
+in (thực phẩm [2])
+food.append ('cake')
+in (thực phẩm)
+food.insert (3, 'tacos')
+in (thực phẩm)
+``
+###  Thử thách mã hóa 3
+- Nhiệm vụ số 1: Sử dụng hàm vòng lặp và phạm vi, in "Tôi là lập trình viên" 5 lần.
+- Nhiệm vụ số 2: Tạo một hàm hiển thị các giá trị bình phương của các số từ 1 đến 9.
+###  Giải pháp thách thức mã hóa 3
+- Nhiệm vụ 1:
+    ``
+    cho x trong phạm vi (5):
+        print ('Tôi là một lập trình viên') 
+    ``
+- Nhiệm vụ 2:
+    ``
+    def display_square ():
+        cho x trong phạm vi (1,10):
+            in (x * x)
+    display_square ()
+    ``
+###  Ghi chú & Tóm tắt cho Phần 3
