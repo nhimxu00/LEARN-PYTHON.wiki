@@ -1,4 +1,4 @@
-#  Lớp học Python hoàn chỉnh: Học Python từ Scratch - Tháng 7 năm 2020
+#  Lớp học Python hoàn chỉnh: Học Python 
 ##  Mô tả
 - Học phiên bản Python mới nhất, tức là Python 3
 - Hiểu và học từng khái niệm Python.
