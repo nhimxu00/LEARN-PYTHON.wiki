@@ -27,42 +27,42 @@
 ###  Xử lý ngoại lệ trong Python
 - Cách xử lý các ngoại lệ trong Python:
     ``
-    thử:
+    try:
         # làm việc gì đó
-    ngoại trừ:
+    except:
         print ("Đã xảy ra ngoại lệ")
     ``
 - Khi một ngoại lệ xảy ra, chương trình sẽ chạy vào khối bên dưới dòng ngoại trừ:, khi đó đoạn tiếp theo của khối thử / ngoại trừ sẽ tiếp tục thực thi.
 - Để xử lý từng ngoại lệ ngoại lệ riêng lẻ, loại ngoại lệ có thể được chỉ định trong khai báo ngoại trừ
     ``
-    thử:
-        # làm việc gì đó
-    ngoại trừ ErrorType1:
-        print ("Loại lỗi 1")
-    ngoại trừ ErrorType2:
-        print ("Loại lỗi 2")
-    ngoại trừ:
-        print ("Ngoại lệ khác")
+    try:
+        # do something
+    except ErrorType1:
+        print("Error type 1")
+    except ErrorType2:
+        print("Error type 2")
+    except:
+        print("Other exception")
    `` 
    Thí dụ
    ``
-    thử:
-        x = int ('a')
-    ngoại trừ ValueError:
-        print ("Số đầu vào không hợp lệ")
-    ngoại trừ:
-        print ("Ngoại lệ khác")   
+    try:
+        x = int('a')
+    except ValueError:
+        print("Invalid input number")
+    except:
+        print("Other exception")  
    ``
 
 ###  Cuối cùng chặn
 - Trong trường hợp bạn muốn thực hiện một hành động sau khi hoàn thành một công việc bất kể ngoại lệ xảy ra trong quá trình thực hiện công việc đó, cấu trúc có thể được sử dụng:
     ``
-    thử:
-    # làm việc gì đó
-    ngoại trừ:
-    print ("Đã xảy ra ngoại lệ")
-    cuối cùng:
-    print ('Sau khi thử / ngoại trừ kết thúc')
+    try:
+   # do something
+   except:
+       print("Exception occurred")
+   finally:
+       print('After try/except finished')
     ``
 ### File handling
 - Mở tệp bằng Python:
@@ -97,7 +97,7 @@
 - Đọc từng dòng của tệp:
     Nếu tệp được mở ở chế độ văn bản ('r'), có thể đọc tệp theo dòng với cấu trúc:
     ``
-    cho dòng trong f:
+   for line in f:
         # dòng quy trình
     ``
 ###  Thêm dữ liệu vào tệp
@@ -125,13 +125,13 @@
 ### Thêm  vào một tệp
 - Sau khi mở tệp bằng lệnh open, đóng tệp bằng lệnh close để tránh bỏ sót nội dung tệp khi kết thúc chương trình. Để tránh quên đóng tệp sau khi mở, bạn có thể sử dụng cấu trúc with:
     ``
-    với open (<tên_tệp>, <mode>, <encoding>) là f:
+    wiht open (<tên_tệp>, <mode>, <encoding>) là f:
         # Xử lý tệp
     ``
 - Với cấu trúc with, tập tin sẽ tự động đóng khi chương trình chạy xong khối bên trong with.
     Ví dụ:
     ``
-    với open ('test.txt', 'w') là f:
+    with open ('test.txt', 'w') là f:
         f.write ('Dòng1 \ n')
         f.write ('Line2 \ n')
     ``
@@ -144,17 +144,17 @@
 - Viết một hàm chia hai số, thiết kế hàm theo cách mà nó xử lý ngoại lệ chia cho số không.
 ###  Giải pháp thử thách lập trình 5
     ``
-    def chia (a, b):
-        thử:
-            trả lại a / b
-        ngoại trừ ZeroDivisionError:
-            print ("Có lỗi chia cho 0")
-            trả về 0
-    
-    x = float (input ('Nhập một số'))
-    y = float (input ('Nhập giá trị mà bạn muốn chia số'))
-    kết quả = chia (x, y)
-    in (kết quả)
+   def divide(a,b):
+       try:
+           return a/b
+       except ZeroDivisionError:
+           print("There is a divide by zero error")
+           return 0
+
+x = float(input('Enter a number'))
+y = float(input('Enter value by which you want to divide the number'))
+result = divide(x, y)
+print(result)
     ``
 ###  Thử thách mã hóa 6
 - Viết mã Python để mở một tệp có tên demo.txt và ghi một số dữ liệu ngẫu nhiên vào đó.
