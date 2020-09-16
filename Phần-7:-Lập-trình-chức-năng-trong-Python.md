@@ -17,22 +17,22 @@
     - Nó không thay đổi hoặc sửa đổi biến đầu vào.
 
     Thí dụ:
-    ``
-    def pure_func (Danh sách): 
+    ```
+    def pure_func(List): 
         New_List = [] 
-        cho tôi trong Danh sách: 
-            New_List.append (i ** 2) 
-        trả về New_List 
+        for i in List: 
+             New_List.append(i**2) 
+         return New_List 
     Original_List = [1, 2, 3, 4] 
-    Modified_List = pure_func (Original_List) 
-    print ("Danh sách gốc:", Original_List) 
-    print ("Danh sách được sửa đổi:", Modified_List) 
-    ``
+    Modified_List = pure_func(Original_List) 
+    print("Original List:", Original_List) 
+    print("Modified List:", Modified_List) 
+    ```
     Đầu ra:
-    ``
+    ```
     Danh sách ban đầu: [1, 2, 3, 4]
     Danh sách được sửa đổi: [1, 4, 9, 16]
-    ``
+    ```
 ###  Lambdas bằng Python
 - Một hàm lambda là một hàm ẩn danh nhỏ.
 - Một hàm lambda có thể nhận bất kỳ số lượng đối số nào, nhưng chỉ có thể có một biểu thức.
@@ -61,17 +61,17 @@
 - Hàm filter () trả về một trình lặp là các mục được lọc thông qua một hàm để kiểm tra xem mục đó có được chấp nhận hay không.
 - Cú pháp: `` `filter (chức năng, có thể lặp lại)` `'
     Thí dụ:
-    ``
-    tuổi = [5, 12, 17, 18, 24, 32]
-    def myFunc (x):
-    nếu x <18:
-        trả về Sai
-    khác:
-        trả về True
-    người lớn = bộ lọc (myFunc, độ tuổi)
-    cho x ở người lớn:
-    print (x)
-    ``
+    ```
+    ages = [5, 12, 17, 18, 24, 32]
+    def myFunc(x):
+    if x < 18:
+        return False
+    else:
+        return True
+    adults = filter(myFunc, ages)
+    for x in adults:
+         print(x)
+    ```
     Đầu ra:
     ``
     18
@@ -95,21 +95,22 @@
 
 Thiết kế hai chức năng đã đề cập ở trên và áp dụng chúng đồng thời trên giá.
 ###  Giải pháp thử thách mã hóa 9
-    ``
-    def student_discount (price):
-        price = price - (giá * 10) / 100
-        giá trả lại
-    
-    def bổ sung_discount (giá mới):
-        newprice = newprice - (newprice * 5) / 100
-        trả lại giá mới
-    
-    sell_price = 100
-    
-    # áp dụng đồng thời cả hai chiết khấu
-    
-    in (số_khoản bổ sung (số_khoản_sinh_viên (giá_bán)))
-    ``
+    ```
+    def student_discount(price):
+        price = price - (price * 10) / 100
+        return price
+
+    def additional_discount(newprice):
+         newprice = newprice - (newprice * 5) / 100
+          return newprice
+
+    selling_price = 100
+
+    #applying both discounts simultaneously
+
+    print(additional_discount(student_discount(selling_price)))
+   
+    ```
 ###  Thử thách mã hóa 10
 - Tính giá trị của biểu thức toán học x * (x + 5) ^ 2 trong đó x = 5 bằng cách sử dụng biểu thức lambda.
 ###  Giải pháp thử thách lập trình 10
@@ -122,14 +123,14 @@ Thiết kế hai chức năng đã đề cập ở trên và áp dụng chúng �
 - Xây dựng chức năng giảm giá 10% tất cả các sản phẩm.
 - Sử dụng bản đồ để áp dụng chức năng cho tất cả các phần tử của danh sách để tất cả các sản phẩm được giảm giá
 ###  Giải pháp thử thách mã hóa 11
-    ``
-    giảm giá def (giá):
-        price = price - (giá * 10) / 100
-        giá trả lại
-    
-    product_prices = [100, 200, 300, 400, 500]
-    
-    updated_prices = list (map (giảm giá, product_prices))
-    
-    in ấn
-    ``
+    ```
+def discount(price):
+    price = price - (price * 10) / 100
+    return price
+
+product_prices = [100, 200, 300, 400, 500]
+
+updated_prices = list(map(discount,product_prices))
+
+print(updated_prices)
+    ```
