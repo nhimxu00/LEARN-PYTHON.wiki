@@ -14,8 +14,7 @@
 - Tìm hiểu cách thực hiện phân tích dữ liệu bằng Python
 - Học lập trình hướng đối tượng bằng Python
 ##  Lập kế hoạch
-- Thời gian dự kiến: 96,05 giờ
-- Ngày kết thúc dự kiến: 04/08/2020
+- Thời gian dự kiến: 2 tháng
 
 ##  Ngày 0 
 * Thiết lập khung dự án
