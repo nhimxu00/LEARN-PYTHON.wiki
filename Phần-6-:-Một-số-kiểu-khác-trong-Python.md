@@ -68,7 +68,7 @@
         print (word, ':', words_count [word])
     ``
     - Ví dụ 2: Chuyển cách phát âm tiếng Việt của một số trong phạm vi 1-99 thành giá trị số đó. Ví dụ: tám mươi lăm → 85
-    ``
+    ```
     bang_so1 = {'một': 1, 'hai': 2, 'ba': 3, 'bốn': 4, 'năm': 5, 'sáu': 6, 'bảy': 7, 'tám': 8 , 'chín': 9, 'dec': 10}
     bang_so2 = {'một' : 1, 'hai' : 2, 'ba' : 3, 'bốn' : 4, 'lăm' : 5, 'sáu' : 6, 'bảy' : 7, 'tám' : 8, 'chín' : 9}
     bang_so3 = {'mươi' : 0, 'mốt' : 1, 'hai' : 2, 'ba' : 3, 'bốn' : 4, 'tư' : 4, 'lăm' : 5, 'sáu' : 6, 'bảy' : 7, 'tám' : 8, 'chín' : 9}
@@ -94,16 +94,12 @@
         print('Không tồn tại số')
     ```
 ### Dictionaries Function
-- dict.clear (): Delete all data inside the object
-statue
-- dict.copy (): Returns a copy of the object
-- dict.fromkeys (seq [, value]): Create an object with
-list key from seq and if passed value then get
-That makes the values for the elements.
-- dict.has_key (key): check if a key exists in
-object or not.
-- dict.keys (): Returns a List containing the keys
-- dict.values (): Returns a List containing values
+-dict.clear (): Xóa tất cả dữ liệu bên trong tượng đối tượng
+-dict.copy (): Trả về bản sao của đối tượng
+-dict.fromkeys (seq [, value]): Tạo một đối tượng với khóa danh sách từ seq và nếu -truyền giá trị thì lấy Điều đó làm giá trị cho các phần tử.
+-dict.has_key (key): kiểm tra xem có khóa tồn tại trong đối tượng hay không.
+-dict.keys (): Trả về một Danh sách chứa các khóa
+-dict.values ​​(): Trả về một Danh sách chứa các giá trị
 ### Tuples
 - Dữ liệu Tuple tương tự như kiểu List, chỉ khác là không thể sửa (thêm, xóa). Các phần tử của dữ liệu nhóm được bao gồm trong ()
     ``
@@ -169,12 +165,12 @@ object or not.
 ###  Hàm chuỗi
 - str (): chuyển đổi từ các kiểu dữ liệu khác sang dữ liệu chuỗi
     ``
-    >>> tuổi = 1
+    >>> age = 1
     >>> print (type (age))
-    <lớp 'int'>
-    >>> age = str (tuổi)
+    <class 'int'>
+    >>> age = str (age)
     >>> print (type (age))
-    <lớp 'str'>
+    <class 'str'>
     ``
 - Lower (): chuyển đổi các giá trị chuỗi thành chữ thường
     ``
@@ -223,19 +219,19 @@ object or not.
 - Từ điển nên bao gồm ít nhất 5 yếu tố.
 ###  Giải pháp thử thách lập trình 7
     ``
-    Products = {"Ghế": 40, "Ghế sofa": 500, "Bàn": 90, "Màn hình": 100, "Thảm": 200}
-    newproduct = input ('Nhập tên sản phẩm')
-    nếu (sản phẩm mới trong các sản phẩm):
-        print (products.get (newproduct))
-    khác:
-        print ('Không Tìm thấy Sản phẩm')
+   products = {"Chair":40, "Sofa": 500, "Table": 90, "Monitor": 100 , "Carpet": 200}
+  newproduct = input('Enter product name')
+  if(newproduct in products):
+      print(products.get(newproduct))
+  else:
+      print('Product Not Found')
     ``
 ###  Thử thách mã hóa 8
 - Liệt kê tất cả các số lẻ từ 1 đến 100 bằng cách sử dụng danh sách trong Python.
 ###  Giải pháp thử thách lập trình 8
 ``
-new_list = list (range (1, 100))
-cho x trong new_list:
-    nếu x% 2! = 0:
+new_list = list(range(1, 100))
+for x in new_list:
+    if x % 2 != 0:
         print (x)
 ``
